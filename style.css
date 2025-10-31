@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background-color: #121212;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e1e1e;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffb300;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffb300;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cart {
+  font-size: 24px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.signup {
+  background-color: #ffb300;
+  color: #000;
+}
+
+.signup:hover {
+  background-color: #e6a000;
+}
+
+.login {
+  background-color: transparent;
+  color: #ffb300;
+  border: 2px solid #ffb300;
+}
+
+.login:hover {
+  background-color: #ffb300;
+  color: #000;
+}
+
+
+.hero {
+  height: 80vh;
+  background: url('assets/Image_fx\ \(50\).jpg') no-repeat center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #000000;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #000000;
+  margin-top: 10px;
+}
+
+
+footer {
+  background: #2b2b2b;
+  padding: 50px 80px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  flex: 1;
+  margin: 20px;
+  min-width: 250px;
+}
+
+.footer-section h2 {
+  color: #ffb300;
+  margin-bottom: 20px;
+}
+
+.footer-section p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #ffb300;
+}
+
+.email-box {
+  display: flex;
+  align-items: center;
+  background: #1e1e1e;
+  border-radius: 30px;
+  overflow: hidden;
+  width: 250px;
+}
+
+.email-box input {
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  background: transparent;
+  color: #fff;
+  flex: 1;
+}
+
+.email-box button {
+  background: #ffb300;
+  border: none;
+  color: #000;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.signup-btn {
+  background: transparent;
+  color: #ffb300;
+  border: 2px solid #ffb300;
+  padding: 10px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #ffb300;
+  color: #000;
+}
